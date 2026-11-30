@@ -10,7 +10,7 @@ app.use(express.json());
 
 // Mock user credentials
 const user = {
-    email: "test@gmail.com",
+    email: "vanitharajen@gmail.com",
     password: "welcome123"
 };
 
